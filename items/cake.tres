@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://cl00lmgxijnoh"]
+
+[ext_resource type="Texture2D" uid="uid://dm8lh5g72n0ox" path="res://assets/items/cake.png" id="1_xlakf"]
+[ext_resource type="Script" uid="uid://q3pk1q68iryx" path="res://item.gd" id="2_74a7f"]
+
+[resource]
+script = ExtResource("2_74a7f")
+name = "Cake"
+desc = "The cake is a lie"
+icon = ExtResource("1_xlakf")
+fight_desc = "make you happy"
+extral_desc = "or you can eat it..."
+metadata/_custom_type_script = "uid://q3pk1q68iryx"

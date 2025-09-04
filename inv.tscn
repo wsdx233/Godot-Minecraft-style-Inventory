@@ -1,0 +1,299 @@
+[gd_scene load_steps=10 format=3 uid="uid://bhrqn7mctbfhb"]
+
+[ext_resource type="Script" uid="uid://b0o2gc0e61m4u" path="res://inv.gd" id="1_1ly1c"]
+[ext_resource type="Texture2D" uid="uid://cyaw0dowu0dq" path="res://assets/inventory.png" id="1_noaob"]
+[ext_resource type="PackedScene" uid="uid://q73xr8uxai01" path="res://slot.tscn" id="2_7m4oq"]
+[ext_resource type="Texture2D" uid="uid://biu0ld0hueol7" path="res://assets/tooltip/background.png" id="3_kmlj5"]
+[ext_resource type="Texture2D" uid="uid://wxrf7lww5y7g" path="res://assets/tooltip/frame.png" id="4_1ly1c"]
+[ext_resource type="Resource" uid="uid://burtajced5wbx" path="res://items/bow.tres" id="4_wptw3"]
+[ext_resource type="Resource" uid="uid://cl00lmgxijnoh" path="res://items/cake.tres" id="5_fqsu3"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_noaob"]
+texture = ExtResource("1_noaob")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wptw3"]
+texture = ExtResource("3_kmlj5")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[node name="Inv" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ly1c")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -290.0
+offset_top = -290.0
+offset_right = 290.0
+offset_bottom = 290.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_noaob")
+
+[node name="GridContainer" type="GridContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -267.0
+offset_right = 267.0
+offset_bottom = 189.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 9
+
+[node name="Slot" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+item = ExtResource("4_wptw3")
+
+[node name="Slot2" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot3" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot4" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot5" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot6" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot7" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot8" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot9" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot10" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot11" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot12" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot13" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot14" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot15" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot16" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot17" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot18" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot19" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot20" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot21" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot22" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot23" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot24" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot25" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot26" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot27" parent="Panel/GridContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="GridContainer2" type="GridContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -266.0
+offset_top = 203.0
+offset_right = 268.0
+offset_bottom = 266.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 9
+
+[node name="Slot" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+item = ExtResource("5_fqsu3")
+
+[node name="Slot2" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot3" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot4" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot5" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot6" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot7" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot8" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot9" parent="Panel/GridContainer2" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="GridContainer3" type="GridContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 30.0
+offset_top = -231.0
+offset_right = 148.0
+offset_bottom = -105.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 2
+
+[node name="Slot" parent="Panel/GridContainer3" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot2" parent="Panel/GridContainer3" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot3" parent="Panel/GridContainer3" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot4" parent="Panel/GridContainer3" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -268.0
+offset_top = -266.0
+offset_right = -209.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Slot" parent="Panel/VBoxContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot2" parent="Panel/VBoxContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot3" parent="Panel/VBoxContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="Slot4" parent="Panel/VBoxContainer" instance=ExtResource("2_7m4oq")]
+layout_mode = 2
+
+[node name="SlotSecondHand" parent="Panel" instance=ExtResource("2_7m4oq")]
+offset_left = 251.0
+offset_top = 213.0
+offset_right = 310.0
+offset_bottom = 276.0
+
+[node name="SlotSecondResult" parent="Panel" instance=ExtResource("2_7m4oq")]
+offset_left = 504.0
+offset_top = 94.0
+offset_right = 563.0
+offset_bottom = 157.0
+
+[node name="ToolTip" type="Panel" parent="."]
+visible = false
+custom_minimum_size = Vector2(256, 256)
+layout_mode = 1
+offset_right = 476.0
+offset_bottom = 256.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_wptw3")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="ToolTip"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 4.0
+offset_right = -3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_1ly1c")
+patch_margin_left = 9
+patch_margin_top = 9
+patch_margin_right = 9
+patch_margin_bottom = 9
+
+[node name="RichTextLabel" type="RichTextLabel" parent="ToolTip"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 26.0
+offset_top = 30.0
+offset_right = -26.0
+offset_bottom = -29.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 32
+bbcode_enabled = true
+text = "[font_size=32]Bow[/font_size]
+[color=gray]When handing in main hand:[/color][color=green]
+3 Attack Damage
+[/color][color=blue]+ 0.75 range attack[/color]"
+fit_content = true

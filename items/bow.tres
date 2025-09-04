@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://burtajced5wbx"]
+
+[ext_resource type="Texture2D" uid="uid://cfuyoph1d4vec" path="res://assets/items/bow.png" id="1_4sso7"]
+[ext_resource type="Script" uid="uid://q3pk1q68iryx" path="res://item.gd" id="1_dyhxc"]
+
+[resource]
+script = ExtResource("1_dyhxc")
+name = "Bow"
+desc = "Just a bow"
+icon = ExtResource("1_4sso7")
+fight_desc = "+ 3 remote damage"
+extral_desc = "make your friend happy"
+metadata/_custom_type_script = "uid://q3pk1q68iryx"

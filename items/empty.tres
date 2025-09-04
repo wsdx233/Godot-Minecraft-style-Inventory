@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3 uid="uid://cm4u6sc0owqpg"]
+
+[ext_resource type="Script" uid="uid://q3pk1q68iryx" path="res://item.gd" id="1_k3x1g"]
+
+[resource]
+script = ExtResource("1_k3x1g")
+name = "empty"
+desc = "it means there is no item!"
+metadata/_custom_type_script = "uid://q3pk1q68iryx"
